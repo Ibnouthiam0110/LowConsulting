@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/ApplicationWeb.html" },
+    { "source": "/mobile", "destination": "/ApplicationMobile.html" },
+    { "source": "/mockup", "destination": "/Mockup.html" }
+  ]
+}
